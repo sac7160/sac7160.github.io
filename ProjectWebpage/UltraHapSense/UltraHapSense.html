@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Primary Meta Tags -->
+  <!-- TODO: Replace with your paper title and author names -->
+  <meta name="title" content="UltraHapSense">
+  <!-- TODO: Write a compelling 150-160 character description of your research -->
+  <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- TODO: Add 5-10 relevant keywords for your research area -->
+  <meta name="keywords" content="KEYWORD1, KEYWORD2, KEYWORD3, machine learning, computer vision, AI">
+  <!-- TODO: List all authors -->
+  <meta name="author" content="FIRST_AUTHOR_NAME, SECOND_AUTHOR_NAME">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="article">
+  <!-- TODO: Replace with your institution or lab name -->
+  <meta property="og:site_name" content="INSTITUTION_OR_LAB_NAME">
+  <!-- TODO: Same as paper title above -->
+  <meta property="og:title" content="UltraHapSense">
+  <!-- TODO: Same as description above -->
+  <meta property="og:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- TODO: Replace with your actual website URL -->
+  <meta property="og:url" content="https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE">
+  <!-- TODO: Create a 1200x630px preview image and update path -->
+  <meta property="og:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="UltraHapSense">
+  <meta property="article:published_time" content="2024-01-01T00:00:00.000Z">
+  <meta property="article:author" content="FIRST_AUTHOR_NAME">
+  <meta property="article:section" content="Research">
+  <meta property="article:tag" content="KEYWORD1">
+  <meta property="article:tag" content="KEYWORD2">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- TODO: Replace with your lab/institution Twitter handle -->
+  <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
+  <!-- TODO: Replace with first author's Twitter handle -->
+  <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE">
+  <!-- TODO: Same as paper title above -->
+  <meta name="twitter:title" content="UltraHapSense">
+  <!-- TODO: Same as description above -->
+  <meta name="twitter:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- TODO: Same as social preview image above -->
+  <meta name="twitter:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
+  <meta name="twitter:image:alt" content="PAPER_TITLE - Research Preview">
+
+  <!-- Academic/Research Specific -->
+  <meta name="citation_title" content="UltraHapSense">
+  <meta name="citation_author" content="FIRST_AUTHOR_LAST, FIRST_AUTHOR_FIRST">
+  <meta name="citation_author" content="SECOND_AUTHOR_LAST, SECOND_AUTHOR_FIRST">
+  <meta name="citation_publication_date" content="2024">
+  <meta name="citation_conference_title" content="CONFERENCE_NAME">
+  <meta name="citation_pdf_url" content="https://YOUR_DOMAIN.com/static/pdfs/paper.pdf">
+
+  <!-- Additional SEO -->
+  <meta name="theme-color" content="#2563eb">
+  <meta name="msapplication-TileColor" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://ajax.googleapis.com">
+  <link rel="preconnect" href="https://documentcloud.adobe.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+
+  <!-- TODO: Replace with your paper title and authors -->
+  <title>UltraHapSense</title>
+
+  <!-- Favicon and App Icons -->
+  <!-- <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
+  <link rel="apple-touch-icon" href="static/images/favicon.ico"> -->
+  <link rel="icon" href="data:,">
+
+  <!-- Critical CSS - Load synchronously -->
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <!-- Non-critical CSS - Load asynchronously -->
+  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style"
+    onload="this.onload=null;this.rel='stylesheet'">
+
+  <!-- Fallback for browsers that don't support preload -->
+  <noscript>
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+
+  <!-- Fonts - Optimized loading -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Defer non-critical JavaScript -->
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+
+  <!-- Structured Data for Academic Papers -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "PAPER_TITLE",
+    "description": "BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "FIRST_AUTHOR_NAME",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "INSTITUTION_NAME"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "SECOND_AUTHOR_NAME",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "INSTITUTION_NAME"
+        }
+      }
+    ],
+    "datePublished": "2024-01-01",
+    "publisher": {
+      "@type": "Organization",
+      "name": "CONFERENCE_OR_JOURNAL_NAME"
+    },
+    "url": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE",
+    "image": "https://YOUR_DOMAIN.com/static/images/social_preview.png",
+    "keywords": ["KEYWORD1", "KEYWORD2", "KEYWORD3", "machine learning", "computer vision"],
+    "abstract": "FULL_ABSTRACT_TEXT_HERE",
+    "citation": "BIBTEX_CITATION_HERE",
+    "isAccessibleForFree": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "mainEntity": {
+      "@type": "WebPage",
+      "@id": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE"
+    },
+    "about": [
+      {
+        "@type": "Thing",
+        "name": "RESEARCH_AREA_1"
+      },
+      {
+        "@type": "Thing", 
+        "name": "RESEARCH_AREA_2"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Website/Organization Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "INSTITUTION_OR_LAB_NAME",
+    "url": "https://YOUR_INSTITUTION_WEBSITE.com",
+    "logo": "https://YOUR_DOMAIN.com/static/images/favicon.ico",
+    "sameAs": [
+      "https://twitter.com/YOUR_TWITTER_HANDLE",
+      "https://github.com/YOUR_GITHUB_USERNAME"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero-body">
+        <div class="container is-max-desktop">
+          <div class="columns is-centered">
+            <div class="column has-text-centered">
+
+              <!-- Title: hover/focus 시 "Ultrasonic Haptic and Sensing"으로 확장 -->
+              <h1 class="title is-1 publication-title uhs-title" tabindex="0"
+                aria-label="UltraHapSense: Ultrasonic Haptic and Sensing">
+                <span class="uhs-key uhs-ultra" aria-hidden="true">Ultra</span><span class="uhs-ext"
+                  aria-hidden="true">sonic&nbsp;</span><span class="uhs-key uhs-hap" aria-hidden="true">Hap</span><span
+                  class="uhs-ext" aria-hidden="true">tic and&nbsp;</span><span class="uhs-key uhs-sens"
+                  aria-hidden="true">Sens</span><span class="uhs-tail" aria-hidden="true">e</span><span class="uhs-ext"
+                  aria-hidden="true">ing</span><span class="uhs-icon" aria-hidden="true">
+                  <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <linearGradient id="uhs-hand-grad" gradientUnits="userSpaceOnUse" x1="0" y1="4" x2="0" y2="30">
+                        <stop offset="0" stop-color="#495057" />
+                        <stop offset="1" stop-color="#212529" />
+                      </linearGradient>
+                    </defs>
+
+                    <g class="uhs-waves">
+                      <!-- Ultrasonic haptics: array → hand -->
+                      <path class="uhs-wave-haptic" d="M20 50 Q32 43 44 50" />
+                      <path class="uhs-wave-haptic" d="M20 50 Q32 43 44 50" />
+                      <path class="uhs-wave-haptic" d="M20 50 Q32 43 44 50" />
+                      <!-- Acoustic sensing: echo hand → array -->
+                      <path class="uhs-wave-echo" d="M22 35 Q32 41 42 35" />
+                      <path class="uhs-wave-echo" d="M22 35 Q32 41 42 35" />
+                      <!-- Transducer array -->
+                      <g class="uhs-array">
+                        <circle cx="14" cy="58" r="3" />
+                        <circle cx="23" cy="58" r="3" />
+                        <circle cx="32" cy="58" r="3" />
+                        <circle cx="41" cy="58" r="3" />
+                        <circle cx="50" cy="58" r="3" />
+                      </g>
+                    </g>
+
+                    <!-- Hand (hand-drawn) -->
+                    <g class="uhs-hand" fill="url(#uhs-hand-grad)">
+                      <rect x="24" y="8" width="4.6" height="16" rx="2.3" /> <!-- index  -->
+                      <rect x="29.2" y="5" width="4.6" height="19" rx="2.3" /> <!-- middle -->
+                      <rect x="34.4" y="7" width="4.6" height="17" rx="2.3" /> <!-- ring   -->
+                      <rect x="39.4" y="11" width="4.4" height="13" rx="2.2" /> <!-- pinky  -->
+                      <rect x="24" y="17" width="19.8" height="13" rx="6" /> <!-- palm   -->
+                      <rect x="22.4" y="15" width="4.8" height="14" rx="2.4" transform="rotate(-32 24.8 28)" />
+                      <!-- thumb  -->
+                      <!-- Haptic focal point on palm -->
+                      <circle class="uhs-focal" cx="34" cy="23" r="3" />
+                    </g>
+                  </svg>
+                </span>
+              </h1>
+
+              <!-- Full paper title -->
+              <h2 class="subtitle publication-subtitle">
+                Simultaneous Ultrasonic Mid-Air Haptics and Hand Localization
+                with Ultrasonic Transducer Array
+              </h2>
+
+              <!-- Authors -->
+              <div class="is-size-5 publication-authors">
+                <span class="author-block">
+                  <a href="https://sac7160.github.io/" target="_blank">Chang Hyeon Park</a><sup
+                    class="aff">1</sup>,</span>
+                <span class="author-block">
+                  <a href="https://jiwan.kim/" target="_blank">Jiwan Kim</a><sup class="aff">1</sup>,</span>
+                <span class="author-block">
+                  <a href="https://wit.kaist.ac.kr/home" target="_blank">Ian Oakley</a><sup class="aff">1</sup>,</span>
+                <span class="author-block">
+                  <a href="https://czhang.org/" target="_blank">Cheng Zhang</a><sup class="aff">2</sup>,</span>
+                <span class="author-block">
+                  <a href="https://sanghoy.com/" target="_blank">Sang Ho Yoon</a><sup class="aff">1</sup>
+                </span>
+              </div>
+
+              <!-- Affiliations -->
+              <div class="uhs-affiliations">
+                <span><sup class="aff">1</sup>KAIST</span>
+                <span><sup class="aff">2</sup>Cornell University</span>
+              </div>
+
+              <!-- Venue -->
+              <div class="uhs-venue">
+                <a class="uhs-venue-short" href="https://sensys.acm.org/2027/" target="_blank"
+                  rel="noopener noreferrer">
+                  SenSys 2027<i class="fas fa-external-link-alt uhs-venue-icon" aria-hidden="true"></i>
+                </a>
+                <div class="uhs-venue-full">
+                  ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems
+                </div>
+              </div>
+
+              <div class="column has-text-centered">
+                <div class="publication-links">
+                  <!-- TODO: Update with your arXiv paper ID -->
+                  <span class="link-block">
+                    <a href="static/pdfs/UltraHapSense.pdf" target="_blank"
+                      class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fas fa-file-pdf"></i>
+                      </span>
+                      <span>Paper</span>
+                    </a>
+                  </span>
+
+                  <!-- DOI -->
+                  <span class="link-block">
+                    <a href="https://doi.org/10.1145/3862575.3862822" target="_blank" rel="noopener noreferrer"
+                      class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fas fa-link"></i>
+                      </span>
+                      <span>DOI</span>
+                    </a>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaser video-->
+    <section class="hero teaser">
+      <div class="container is-max-desktop">
+        <div class="hero-body">
+          <!-- TODO: Replace with your teaser video -->
+          <video poster="" id="tree" autoplay controls muted loop height="100%" preload="metadata">
+            <!-- TODO: Add your video file path here -->
+            <source src="static/videos/UltraHapSense_result.mp4" type="video/mp4">
+          </video>
+          <!-- TODO: Replace with your video description -->
+          <figcaption class="uhs-teaser-caption">
+            <!-- TODO: Figure 1 캡션 -->
+            <strong>UltraHapSense</strong> simultaneously enables mid-air haptic
+            feedback generation and hand localization using only a UMH ul-
+            trasonic transducer array and four small microphones.
+          </figcaption>
+        </div>
+      </div>
+    </section>
+    <!-- End teaser video -->
+
+    <!-- Teaser image -->
+    <section class="hero teaser">
+      <div class="container is-max-desktop">
+        <div class="hero-body">
+          <figure class="uhs-teaser">
+            <img src="static/images/Teaser.png"
+              alt="UltraHapSense delivers mid-air haptic feedback while localizing the hand with the same ultrasonic transducer array"
+              loading="eager">
+
+          </figure>
+        </div>
+      </div>
+    </section>
+    <!-- End teaser image -->
+
+    <!-- Paper abstract -->
+    <section class="section hero is-light">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+            <h2 class="title is-3">Abstract</h2>
+            <div class="content has-text-justified">
+              <!-- TODO: Replace with your paper abstract -->
+              <p>
+                Ultrasonic Mid-Air Haptics (UMH) provide non-contact tactile sensations, enabling immersive interactions
+                without restricting user movement. Still, conventional UMH systems rely on additional external optical
+                sensing devices for hand localization, which introduces system complexity and raises privacy concerns.
+                We propose UltraHapSense, a novel system that enables simultaneous mid-air haptic feedback and hand
+                localization using a single ultrasonic transducer array and four microphones. To achieve this, we
+                combine haptic feedback and acoustic sensing signals into a single envelope via amplitude modulation,
+                enabling simultaneous haptic rendering and hand localization while suppressing harmonic distortion.
+                Additionally, we propose Haptic-Aware Data Augmentation, which introduces structured noise to the input
+                data based on physical interference patterns to improve robustness to haptic signal-induced acoustic
+                interference. We employ a FiLM-conditioned CNN-BiLSTM model that incorporates haptic focal point
+                information, along with a 2-stage estimation strategy that first estimates wrist position and then joint
+                positions. We conduct experiments to evaluate generalization and robustness under diverse conditions.
+                The results show that UltraHapSense achieves accurate hand localization with an average error of
+                14.73mm, while generating haptic feedback at 133.93 dB SPL, demonstrating the feasibility of
+                re-purposing a UMH transducer array for both haptic rendering and acoustic sensing without relying on
+                external optical sensing devices.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End paper abstract -->
+
+
+    <!-- Image carousel -->
+    <section class="hero is-small">
+      <div class="hero-body">
+        <div class="container">
+          <div id="results-carousel" class="carousel results-carousel">
+            <div class="item">
+              <!-- TODO: Replace with your research result images -->
+              <img src="static/images/System Overview.png" alt="First research result visualization" loading="lazy" />
+              <!-- TODO: Replace with description of this result -->
+              <h2 class="subtitle has-text-centered">
+                System Overview. The hand localization system consists of 4 main components: (1) sensing and haptic
+                signals are simultaneously transmitted using amplitude modulation, (2) acoustic reflections from the
+                hand are captured by 4 microphones, (3) cross-correlation is applied to generate echoprofile,
+                and (4) a CNN-FiLM-BiLSTM model predicts palm position. The estimated hand coordinates are used to
+                generate ultrasonic mid-air haptic feedback.
+              </h2>
+            </div>
+            <div class="item">
+              <!-- Your image here -->
+              <img src="static/images/Hardware.png" alt="Second research result visualization" loading="lazy" />
+              <h2 class="subtitle has-text-centered">
+                System diagram (left) and top view of the fabricated hardware prototype (right), including the
+                ultrasonic transducer array and microphones.
+              </h2>
+            </div>
+            <div class="item">
+              <!-- Your image here -->
+              <img src="static/images/DataAugmentation.png" alt="Third research result visualization" loading="lazy" />
+              <h2 class="subtitle has-text-centered">
+                Overview of Haptic-Aware Data Augmentation. (A) Haptic focal point configurations used for Haptic-Aware
+                Data Augmentation. (B)Echo profile when only sensing signal is transmitted (C)Echo
+                profile when both sensing and haptic signals are simultaneously transmitted, with the focal points at
+                (0, 0, 150), (-30,-30,150), (30,30,150). For each haptic condition, echo profiles are generated
+                and compared with the baseline (only sensing) echo profile. Common interference regions by
+                haptic signals are identified as haptic-induced inference regions that consistently show significant
+                deviations from the only-sensing baseline across haptic conditions.
+              </h2>
+            </div>
+            <div class="item">
+              <!-- Your image here -->
+              <img src="static/images/Model.png" alt="Fourth research result visualization" loading="lazy" />
+              <h2 class="subtitle has-text-centered">
+                Overview of the haptic-aware CNN-FiLM-BiLSTM model. 4 echo profiles and 4 differential
+                echo profiles are temporally folded and processed by a CNN backbone, where FiLM layers modulate feature
+                maps based on the haptic focal point. The extracted features are then fed into a BiLSTM to capture
+                temporal dependencies, enabling robust hand localization under haptic-induced interference.
+              </h2>
+            </div>
+            <div class="item">
+              <!-- Your image here -->
+              <img src="static/images/Result_Overview.png" alt="Fourth research result visualization" loading="lazy" />
+              <h2 class="subtitle has-text-centered">
+                Hand localization performance results. MAE (left) and MPJPE (right) across three protocols
+                (within-session, cross-session, and cross-user) under three signal conditions (Only Sensing,
+                Center Haptic, and Edge Haptic).
+              </h2>
+            </div>
+            <div class="item">
+              <!-- Your image here -->
+              <img src="static/images/Qualitative_Result.png" alt="Fourth research result visualization"
+                loading="lazy" />
+              <h2 class="subtitle has-text-centered">
+                Comparison of (A) ground truth and (B) predicted hand joint trajectories over 45 frames.
+              </h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End image carousel -->
+
+
+
+
+    <!--BibTex citation -->
+    <section class="section" id="BibTeX">
+      <div class="container is-max-desktop content">
+        <div class="bibtex-header">
+          <h2 class="title">BibTeX</h2>
+          <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+            <i class="fas fa-copy"></i>
+            <span class="copy-text">Copy</span>
+          </button>
+        </div>
+        <pre id="bibtex-code"><code>@inproceedings{10.1145/3842436.3843810,
+author = {Changhyeon Park, Jiwan Kim, Ian Oakley, Cheng Zhang, and Sang Ho Yoon},
+title = {UltraHapSense: Simultaneous Ultrasonic Mid-Air Haptics and Hand Localization with Ultrasonic Transducer Array.},
+year = {2027},
+isbn = {9798400731242},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3862575.3862822},
+doi = {10.1145/3862575.3862822},
+location = {Boulder, CO, USA}
+}</pre>
+      </div>
+    </section>
+    <!--End BibTex citation -->
+
+
+    <footer class="footer">
+      <div class="container">
+        <div class="columns is-centered">
+          <div class="column is-8">
+            <div class="content">
+
+              <p>
+                This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template"
+                  target="_blank">Academic Project Page Template</a> which was adopted from the <a
+                  href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+                You are free to borrow the source code of this website, we just ask that you link back to this page in
+                the footer. <br> This website is licensed under a <a rel="license"
+                  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+                  Commons Attribution-ShareAlike 4.0 International License</a>.
+              </p>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Statcounter tracking code -->
+
+    <!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+    <!-- End of Statcounter Code -->
+
+</body>
+
+</html>
